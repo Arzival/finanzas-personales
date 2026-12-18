@@ -1,0 +1,7 @@
+node_modules/
+vendor/
+.env
+*.sqlite
+*.sqlite-journal
+frontend/dist/
+.DS_Store
